@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Josh Forden</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <!-- Toggle: fixed top-center, visible in both modes -->
+    <div id="toggle" class="fixed top-4 left-1/2 -translate-x-1/2 z-50 flex gap-2 text-sm">
+      <button id="btn-readme">readme</button>
+      <button id="btn-terminal">terminal</button>
+    </div>
+
+    <!-- Readme view -->
+    <div id="view-readme"></div>
+
+    <!-- Terminal view: full-viewport bezel, hidden by default -->
+    <div id="view-terminal" class="hidden fixed inset-0 flex flex-col">
+      <div id="bezel-bar" class="flex items-center justify-center px-4 py-2 border-b text-sm">
+        terminal
+      </div>
+      <div id="terminal-screen" class="flex-1 overflow-y-auto p-6 font-mono text-sm">
+        <div id="terminal-output"></div>
+        <div class="flex mt-2">
+          <span class="mr-2">$</span>
+          <input id="terminal-input" type="text" class="flex-1 bg-transparent outline-none" autocomplete="off" />
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

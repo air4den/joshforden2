@@ -1,0 +1,29 @@
+{
+  "about": {
+    "name": "Josh Forden",
+    "description": "A short bio about yourself.",
+    "links": [
+      { "name": "GitHub", "url": "https://github.com/joshforden", "img": "" },
+      { "name": "LinkedIn", "url": "https://linkedin.com/in/joshforden", "img": "" }
+    ]
+  },
+  "experience": [
+    {
+      "company": "Company Name",
+      "role": "Software Engineer",
+      "state": "NY",
+      "start_month": "Jan",
+      "start_year": 2022,
+      "end_month": null,
+      "end_year": null,
+      "to_present": true,
+      "description": [
+        "Did something impactful.",
+        "Built something cool."
+      ],
+      "skills": ["TypeScript", "React", "AWS"],
+      "company_img": ""
+    }
+  ],
+  "projects": []
+}
